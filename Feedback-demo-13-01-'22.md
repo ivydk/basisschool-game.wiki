@@ -12,9 +12,9 @@
 - Paard gaat sloom 
 
 ### Suggesties
-? Beperkt aantal raketten 
-? Paard/spion meerdere levens geven 
-? Upgrades 
+* Beperkt aantal raketten 
+* Paard/spion meerdere levens geven 
+* Upgrades 
 
 ## Groepje 2 (1j/2m)
 ### Plus
@@ -37,7 +37,7 @@
 - Niet duidelijk dat je naar een volgend level gaat 
 
 ### Suggesties
-? Achtergrond veranderen bij een nieuw level 
+* Achtergrond veranderen bij een nieuw level 
 
 ## Eigen ideeën na de demo's
 * Bij een level up alles sneller laten gaan
