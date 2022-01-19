@@ -1,4 +1,4 @@
-##** Groepje 1 (2j/1m) **
+##Groepje 1 (2j/1m)
 ### Plus
 + Kan met drie personen 
 + Leuke player 
@@ -16,7 +16,7 @@
 ? Paard/spion meerdere levens geven 
 ? Upgrades 
 
-## ** Groepje 2 (1j/2m) **
+## Groepje 2 (1j/2m)
 ### Plus
 + Leuk om te spammen 
 + Wormpjes bewegen 
@@ -25,7 +25,7 @@
 ### Min
 - Paardjes gaan dood 
 
-## ** Groepje 3 (3m) **
+## Groepje 3 (3m)
 ### Plus
 + Klikken om te schieten 
 + Meerdere mensen kunnen het spelen door de touchscreen 
