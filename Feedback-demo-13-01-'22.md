@@ -1,4 +1,4 @@
-##Groepje 1 (2j/1m)
+## Groepje 1 (2j/1m)
 ### Plus
 + Kan met drie personen 
 + Leuke player 
