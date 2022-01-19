@@ -1,13 +1,13 @@
 ** Groepje 1 (2j/1m) **
-+ Kan met drie personen 
-+ Leuke player 
-+ Schieten
-+ Spion 
-+ Het wordt moeilijker 
-+ Leuk om samen te spelen 
+* + Kan met drie personen 
+* + Leuke player 
+* + Schieten
+* + Spion 
+* + Het wordt moeilijker 
+* + Leuk om samen te spelen 
 
-- Makkelijk met touchscreen 
-- Paard gaat sloom 
+* - Makkelijk met touchscreen 
+* - Paard gaat sloom 
 
 ? Beperkt aantal raketten 
 ? Paard/spion meerdere levens geven 
@@ -34,11 +34,11 @@
 ? Achtergrond veranderen bij een nieuw level 
 
 ** Eigen ideeën na de demo's **
-> ? Bij een level up alles sneller laten gaan
-> ? Moeilijker maken zodat ze ook de vragen moeten beantwoorden
-> ? Rakketjes wat kleiner 
-> ? Een maximum aantal rakketen 
-> ? Rakketen weg laten gaan als ze iets hebben geraakt 
-> ? Uitleg pagina bij een fout antwoord 
-> ? Uitleg pagina na het start scherm (start -> uitleg -> game -> ...) 
-> ? Muntjes schieten voor geld -> upgrades mee kopen 
+? Bij een level up alles sneller laten gaan
+? Moeilijker maken zodat ze ook de vragen moeten beantwoorden
+? Rakketjes wat kleiner 
+? Een maximum aantal rakketen 
+? Rakketen weg laten gaan als ze iets hebben geraakt 
+? Uitleg pagina bij een fout antwoord 
+? Uitleg pagina na het start scherm (start -> uitleg -> game -> ...) 
+? Muntjes schieten voor geld -> upgrades mee kopen 
