@@ -32,12 +32,6 @@
 * Marsvirus 
 
 ## Groep 3
-### Plus 
-*
-
-### Min 
-*
-
 ### Suggesties
 * Virussen terug sturen naar de hacker 
 * Verschillende avatars 
