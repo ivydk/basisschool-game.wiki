@@ -1,36 +1,42 @@
 ** Groepje 1 (2j/1m) **
-* + Kan met drie personen 
-* + Leuke player 
-* + Schieten
-* + Spion 
-* + Het wordt moeilijker 
-* + Leuk om samen te spelen 
+## Plus
++ Kan met drie personen 
++ Leuke player 
++ Schieten
++ Spion 
++ Het wordt moeilijker 
++ Leuk om samen te spelen 
 
-* - Makkelijk met touchscreen 
-* - Paard gaat sloom 
+## Min
+- Makkelijk met touchscreen 
+- Paard gaat sloom 
 
+## Suggesties
 ? Beperkt aantal raketten 
 ? Paard/spion meerdere levens geven 
 ? Upgrades 
 
 ** Groepje 2 (1j/2m) **
+## Plus
 + Leuk om te spammen 
 + Wormpjes bewegen 
 + Ontstaat een gevoel om te willen winnen 
 + 'Ik zou dit elke dag kunnen spelen'
-
+## Min
 - Paardjes gaan dood 
 
 ** Groepje 3 (3m) **
+## Plus
 + Klikken om te schieten 
 + Meerdere mensen kunnen het spelen door de touchscreen 
 + Spy 
 + Je zou het kunnen spelen op het digibord 
-
+## Min 
 - In het begin niet logisch dat je moet schieten 
 - Moeilijk 
 - Niet duidelijk dat je naar een volgend level gaat 
 
+## Suggesties
 ? Achtergrond veranderen bij een nieuw level 
 
 ** Eigen ideeën na de demo's **
