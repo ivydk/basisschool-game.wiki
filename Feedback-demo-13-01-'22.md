@@ -31,6 +31,7 @@
 + Meerdere mensen kunnen het spelen door de touchscreen 
 + Spy 
 + Je zou het kunnen spelen op het digibord 
++ Link overgenomen om thuis te spelen
 ### Min 
 - In het begin niet logisch dat je moet schieten 
 - Moeilijk 
